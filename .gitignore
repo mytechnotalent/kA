@@ -1,0 +1,19 @@
+# Built engine
+engine
+build/
+kA.app/
+
+# Python
+__pycache__/
+
+# Blender backups
+*.blend1
+
+# macOS
+.DS_Store
+
+# Release archives
+*.zip
+
+# raylib headers: the assembler does not read them
+lib/include/

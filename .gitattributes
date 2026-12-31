@@ -1,0 +1,11 @@
+# GitHub shows this project as what it is: ARM64 assembly language
+* linguist-detectable=false
+*.s linguist-detectable=true linguist-language=Assembly
+
+# Line endings: every text file keeps LF, exactly as it was tested.
+* text=auto eol=lf
+*.a binary
+*.png binary
+*.glb binary
+*.blend binary
+*.wav binary
